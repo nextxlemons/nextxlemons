@@ -10,14 +10,19 @@
 - **Frameworks:** Django, Django REST Framework (Basics), Tkinter, OpenCV, Bootstrap
 - **Database:** MySQL, SQLite, PostgreSQL
 - **Tools:** Git, VS Code, GitHub  
-- **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA),SDLC, CRUD Operations
+- **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), CRUD Operations
 
 ---
 
 ## About Me  
 - 📍 Based in **Pune, Maharastra, India**  
-- 📧 Reach me at **pratiksalunke2011@gmail.com**  
-- 🔗 Connect on [**LinkedIn**](https://www.linkedin.com/in/pratiksalunke2011/)  
+- 🔗 Connect here
+<a href="https://www.linkedin.com/in/pratiksalunke2011/">
+  <img src="https://img.shields.io/badge/-Pratik Salunke-blue?style=for-the-badge&logo=Linkedin&logoColor=white" />
+</a>
+<a href="mailto:pratiksalunke2011@gmail.com">
+  <img src="https://img.shields.io/badge/-pratiksalunke2011@gmail.com-c14438?style=for-the-badge&logo=Gmail&logoColor=white" />
+</a>
 
 ---
 ✨ Always exploring and learning new/old technologies to build impactful apps & solutions.  
