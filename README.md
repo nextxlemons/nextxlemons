@@ -1,6 +1,6 @@
 ## Hellooo everybody 👋 I'm Pratik 
 
-🚀 **Python Developer**
+🚀 **Aspiring Python Developer**
 
 ---
 
