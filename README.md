@@ -27,6 +27,10 @@
 ---
 ✨ Always exploring and learning new/old technologies to build impactful apps & solutions.  
 ---
+---
+😁 Fun Fact: Chacha Vasteganahuyee
+---
+---
 <!--
 **nextxlemons/nextxlemons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
