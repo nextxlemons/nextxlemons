@@ -7,7 +7,7 @@
 ## 🛠️ Skills & Technologies  
 
 - **Programming Languages:** Python, C, Java, SQL, JavaScript, HTML/CSS
-- **Frameworks:** Django, Django REST Framework (Basics), Tkinter, OpenCV, Bootstrap
+- **Frameworks:** Django, Django REST Framework (Basics),FastAPI, Tkinter, OpenCV, Bootstrap
 - **Database:** MySQL, SQLite, PostgreSQL
 - **Tools:** Git, VS Code, GitHub  
 - **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), CRUD Operations
