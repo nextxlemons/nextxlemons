@@ -13,7 +13,7 @@
 - **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), CRUD Operations
 
 ---
-
+<!--
 ## About Me  
 - 📍 Based in **Pune, Maharastra, India**  
 - 🔗 Connect here
@@ -23,7 +23,7 @@
 <a href="mailto:pratiksalunke2011@gmail.com">
   <img src="https://img.shields.io/badge/-pratiksalunke2011@gmail.com-c14438?style=for-the-badge&logo=Gmail&logoColor=white" />
 </a>
-
+-->
 ---
 ✨ Always exploring and learning new/old technologies to build impactful apps & solutions.  
 ---
