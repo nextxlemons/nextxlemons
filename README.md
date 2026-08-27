@@ -6,14 +6,15 @@
 
 ## 🛠️ Skills & Technologies  
 
-- **Programming Languages:** Python, C, Java, SQL, JavaScript, HTML/CSS
-- **Frameworks:** Django, Django REST Framework (Basics), FastAPI, Tkinter, OpenCV, Bootstrap
+- **Programming Languages:** Python, C, Java, SQL, JavaScript, HTML, CSS
+- **Frameworks:** Django, Django REST Framework, FastAPI, Tkinter, OpenCV, Bootstrap
 - **Database:** MySQL, SQLite, PostgreSQL
-- **Tools:** Git, VS Code, GitHub  
-- **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), CRUD Operations
+- **Tools:** Git, GitHub, VS Code, Postman, Claude Code, GitHub Copilot, Supabase
+- **Core CS:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), CRUD Operations, REST API,
+CRUD Operations, JWT Authentication
+
 
 ---
-<!--
 ## About Me  
 - 📍 Based in **Pune, Maharastra, India**  
 - 🔗 Connect here
@@ -25,7 +26,6 @@
 </a>
 
 ---
--->
 ✨ Always exploring and learning new/old technologies to build impactful apps & solutions.  
 ---
 ---
